@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-50: #f0f5fa;
+  --color-brand-100: #e1edf5;
+  --color-brand-200: #c2daf0;
+  --color-brand-300: #93bce3;
+  --color-brand-400: #5d98d1;
+  --color-brand-500: #3b7bb9;
+  --color-brand-600: #2c6198;
+  --color-brand-700: #244e7c;
+  --color-brand-800: #214368;
+  --color-brand-900: #1f3a57;
+  --color-brand-950: #101e30;
+  
+  --color-steel-50: #f6f7f9;
+  --color-steel-100: #eceef2;
+  --color-steel-200: #d5d9e2;
+  --color-steel-300: #b1b8c8;
+  --color-steel-400: #8692a9;
+  --color-steel-500: #66748f;
+  --color-steel-600: #515c74;
+  --color-steel-700: #424a5d;
+  --color-steel-800: #393e4f;
+  --color-steel-900: #333744;
+  --color-steel-950: #21232c;
+}
+
+@layer utilities {
+  .clip-path-slope {
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+  }
+}

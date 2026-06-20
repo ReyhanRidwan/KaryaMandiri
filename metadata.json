@@ -1,0 +1,6 @@
+{
+  "name": "KaryaMandiri",
+  "description": "Website company profile profesional untuk kontraktor konstruksi industri KaryaMandiri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
